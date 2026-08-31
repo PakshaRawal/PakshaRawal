@@ -9,12 +9,15 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Bsc.csit from Farwestern Uniersity
-- 💻 Passionate aboutcoding,videography,photography
-- 🌱 Currently learning **Advanced Django, REST API, and Machine Learning**
-- 🚀 Building real-world web applications
-- 🎯 Looking for **Software Development Internship**
-- 📍 Dhangadhi,Nepal
+-  Bachelor in computer science and information technology from Farwestern University
+-  Passionate aboutcoding,videography,photography
+-  Full-Stack Developer
+-  Python Developer
+-  Qbasic,PHP,C,C++,database(mysql)
+- Advanced Django, REST API, and Machine Learning
+-  Building real-world web applications
+- Software Development
+- 📍Dhangadhi,Nepal
 
 ---
 
@@ -57,6 +60,10 @@
 - CSS
 - JavaScript
 - Responsive Design
+### Advanced Quiz Competition(ICT)
+- HTML
+- CSS
+- JAVASCRIPT
 
 ---
 
